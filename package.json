@@ -103,7 +103,7 @@
       "solid-list": "0.3.0",
       "string-width": "7.2.0",
       "tailwindcss": "4.1.11",
-      "vite": "7.3.6",
+      "vite": "7.3.8",
       "@solidjs/meta": "0.29.4",
       "@solidjs/router": "1.0.0",
       "@solidjs/start": "https://pkg.pr.new/@solidjs/start@dfb2020",
@@ -157,6 +157,9 @@
     "electron"
   ],
   "overrides": {
+    "vite@^7": "7.3.8",
+    "vite@^4": "6.4.6",
+    "vite@^6": "6.4.6",
     "@opentui/core": "catalog:",
     "@opentui/keymap": "catalog:",
     "@opentui/solid": "catalog:",
@@ -183,7 +186,7 @@
     "@tanstack/virtual-core@3.17.8": "patches/@tanstack%2Fvirtual-core@3.17.8.patch",
     "@ff-labs/fff-bun@0.10.5": "patches/@ff-labs%2Ffff-bun@0.10.5.patch",
     "ghostty-web@github:anomalyco/ghostty-web#83c0a07": "patches/ghostty-web@0.3.0.patch",
-    "vite@8.2.2": "patches/vite@8.2.2.patch",
+    "vite@8.2.6": "patches/vite@8.2.6.patch",
     "@modelcontextprotocol/client@2.0.0": "patches/@modelcontextprotocol%2Fclient@2.0.0.patch"
   }
 }
